@@ -1,0 +1,16 @@
+class FunctionalScript {
+  int storedInt;
+
+  FunctionalScript() {
+    storedInt = 0;
+  }
+
+  func GetStoredInt() {
+    return storedInt;
+  }
+
+  func SetStoredInt(var dest) {
+    storedInt = dest;
+  }
+};
+

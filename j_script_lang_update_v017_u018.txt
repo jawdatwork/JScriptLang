@@ -1,0 +1,28 @@
+J Script Lang Update V017 U018
+
+feature update
+
+j assembly script
+
+j script
+
+asset (misc_data_file)
+
+\->
+  Feature Compile Method:
+    feature, feature diagram
+      optional asset(s)
+        \-> compile method [bytecode]
+              for specific feature
+
+FunctionalScript feature
+
+we added a GetStoredInt() method to 
+the storedInt property (FunctionalScript_j.txt -> + FunctionalScript2_j.txt)
+
+see FunctionalScript_jassem.txt
+
+see FunctionalScript2_j.txt
+
+see FunctionalScript_class_diagram.png
+
